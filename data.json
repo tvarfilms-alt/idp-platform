@@ -92,8 +92,8 @@
   "l2": {
     "current": {
       "date": "2026-12-04",
-      "regime": "Neutral",
-      "multiplier": 1.0,
+      "regime": "Risk-on",
+      "multiplier": 1.2,
       "wms": 0.0
     },
     "scores": {
@@ -105,9 +105,9 @@
     "history": [
       {
         "date": "2026-12-04",
-        "regime": "Neutral",
+        "regime": "Risk-on",
         "wms": 0.0,
-        "multiplier": 1.0
+        "multiplier": 1.2
       },
       {
         "date": "2026-12-03",
@@ -2068,7 +2068,7 @@
     }
   ],
   "bonds": {
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "market": {
       "gbi_ytm": null,
       "cbi_ytm": null,
@@ -2090,7 +2090,7 @@
     }
   },
   "meta": {
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-07",
     "calc_versions": {
       "L1": {
         "id": 1,
