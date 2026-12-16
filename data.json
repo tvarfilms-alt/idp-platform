@@ -92,8 +92,8 @@
   "l2": {
     "current": {
       "date": "2026-12-16",
-      "regime": "Neutral",
-      "multiplier": 1.0,
+      "regime": "Risk-on",
+      "multiplier": 1.2,
       "wms": 0.0
     },
     "scores": {
@@ -105,9 +105,9 @@
     "history": [
       {
         "date": "2026-12-16",
-        "regime": "Neutral",
+        "regime": "Risk-on",
         "wms": 0.0,
-        "multiplier": 1.0
+        "multiplier": 1.2
       },
       {
         "date": "2026-12-15",
@@ -2116,8 +2116,8 @@
       "cbi_ytm": null,
       "g_spread": null,
       "key_rate": 14.0,
-      "ruonia": 14.14,
-      "cpi_yoy": 6.87,
+      "ruonia": 14.16,
+      "cpi_yoy": 7.29,
       "real_yield": null,
       "rgbi_index": null
     },
@@ -2153,6 +2153,18 @@
     },
     "last_etl": [
       {
+        "source": "CBR",
+        "status": "SUCCESS",
+        "at": "2026-12-16T23:10:26.809277+00:00",
+        "rows": 4
+      },
+      {
+        "source": "MOEX",
+        "status": "FAILED",
+        "at": "2026-12-16T23:10:20.187815+00:00",
+        "rows": 0
+      },
+      {
         "source": "MOEX",
         "status": "FAILED",
         "at": "2026-12-16T07:44:36.605007+00:00",
@@ -2168,18 +2180,6 @@
         "source": "MOEX",
         "status": "FAILED",
         "at": "2026-12-15T12:55:48.503689+00:00",
-        "rows": 0
-      },
-      {
-        "source": "CBR",
-        "status": "SUCCESS",
-        "at": "2026-12-15T12:55:39.903034+00:00",
-        "rows": 4
-      },
-      {
-        "source": "MOEX",
-        "status": "FAILED",
-        "at": "2026-12-14T23:09:42.071206+00:00",
         "rows": 0
       }
     ]
